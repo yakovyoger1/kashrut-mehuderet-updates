@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 17,
+  "revision": 18,
   "categories": [
     {
       "id": "health",
@@ -2379,11 +2379,56 @@
       "iconUrl": "https://play-lh.googleusercontent.com/yW0pUJhNTIApVDqVDHfHM_Ze0JvCacoH57DWsRzO5IaK9UMMkTyT1jQO2p2-KzoVi1NbUXuRY5YlL99gTrzn_w=s0-br30",
       "iconExtension": "png"
     },
-{"packageName":"com.karriapps.smartsiddurlite","categoryId":"tefila","name":"הסידור החכם","publisher":"Karri Apps","description":"סידור תפילה מלא עם זמני היום, שמציג את התפילה המתאימה לפי התאריך והשעה.","installSource":"play","iconUrl":"https://play-lh.googleusercontent.com/U0uOHPXaWRVShyY-zkxpP0VWeZJM_xUL9Yd0csDM4FkTv9bYeW4nWPgECNfwhZLf8x3ZMelR5h3XXf7Bd6flXA=s0-br30","iconExtension":"png"},
-{"packageName":"com.lionscribe.hebdate","categoryId":"tefila","name":"לוח עברי","publisher":"Lionscribe Software LLC","description":"לוח שנה עברי עם תאריכים עבריים, חגים, זמני היום ותזכורות.","installSource":"play","iconUrl":"https://play-lh.googleusercontent.com/n-rJONASwahXfhdgyo_CCvgj3hhvS66lmsrVVC-525VraQaTfCZYzWowgSRp-7cfkyjxomU2DdLkIqjQZa8sTg=s0-br30","iconExtension":"png"},
-{"packageName":"com.tehilim.book","categoryId":"tefila","name":"תהילים","publisher":"Sound Buttons World","description":"ספר תהילים מלא לקריאה, מחולק לפי ימים ולפי פרקים.","installSource":"play","iconUrl":"https://play-lh.googleusercontent.com/rFbAk3g3wYXzZBUKw1sSOVIgdavcmISrs0rMF_C2KCgO7tQIX-KGYc11joqQfZdZFfXOopVUjQhNzILpcqcSKxI=s0-br30","iconExtension":"png"},
-{"packageName":"org.yomyom.chabadcalendar","categoryId":"tefila","name":"לוח חב\"ד – לוח שנה עברי","publisher":"770Labs","description":"לוח שנה עברי חכם עם זמני היום, שיעורים יומיים ומנהגי חב\"ד.","installSource":"play","iconUrl":"https://play-lh.googleusercontent.com/jVGzhULdqDKQhlewD8nQqzxcV7TgmvrIKSg7el1aWTfJBqc879fqnU80xKjQiq0HaoxdiO4QdNDpdU65ez6-CPU=s0-br30","iconExtension":"png"},
-{"packageName":"com.yiddish24","categoryId":"news","name":"Yiddish24 – חדשות ופודקאסטים","publisher":"Yiddish 24","description":"רדיו ופודקאסטים ביידיש: חדשות, ראיונות ותוכניות.","installSource":"play","iconUrl":"https://play-lh.googleusercontent.com/wT5ud1PSui9q3fLYNAp30EFciMIAkpF3SfaEobmQAwfWURwU5ttyMS5SezxtcNlTLQAumxophEMqunMBK1t1kg=s0-br30","iconExtension":"jpg"},
+    {
+      "packageName": "com.karriapps.smartsiddurlite",
+      "categoryId": "tefila",
+      "name": "הסידור החכם",
+      "publisher": "Karri Apps",
+      "description": "סידור תפילה מלא עם זמני היום, שמציג את התפילה המתאימה לפי התאריך והשעה.",
+      "installSource": "play",
+      "iconUrl": "https://play-lh.googleusercontent.com/U0uOHPXaWRVShyY-zkxpP0VWeZJM_xUL9Yd0csDM4FkTv9bYeW4nWPgECNfwhZLf8x3ZMelR5h3XXf7Bd6flXA=s0-br30",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.lionscribe.hebdate",
+      "categoryId": "tefila",
+      "name": "לוח עברי",
+      "publisher": "Lionscribe Software LLC",
+      "description": "לוח שנה עברי עם תאריכים עבריים, חגים, זמני היום ותזכורות.",
+      "installSource": "play",
+      "iconUrl": "https://play-lh.googleusercontent.com/n-rJONASwahXfhdgyo_CCvgj3hhvS66lmsrVVC-525VraQaTfCZYzWowgSRp-7cfkyjxomU2DdLkIqjQZa8sTg=s0-br30",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.tehilim.book",
+      "categoryId": "tefila",
+      "name": "תהילים",
+      "publisher": "Sound Buttons World",
+      "description": "ספר תהילים מלא לקריאה, מחולק לפי ימים ולפי פרקים.",
+      "installSource": "play",
+      "iconUrl": "https://play-lh.googleusercontent.com/rFbAk3g3wYXzZBUKw1sSOVIgdavcmISrs0rMF_C2KCgO7tQIX-KGYc11joqQfZdZFfXOopVUjQhNzILpcqcSKxI=s0-br30",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "org.yomyom.chabadcalendar",
+      "categoryId": "tefila",
+      "name": "לוח חב\"ד – לוח שנה עברי",
+      "publisher": "770Labs",
+      "description": "לוח שנה עברי חכם עם זמני היום, שיעורים יומיים ומנהגי חב\"ד.",
+      "installSource": "play",
+      "iconUrl": "https://play-lh.googleusercontent.com/jVGzhULdqDKQhlewD8nQqzxcV7TgmvrIKSg7el1aWTfJBqc879fqnU80xKjQiq0HaoxdiO4QdNDpdU65ez6-CPU=s0-br30",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.yiddish24",
+      "categoryId": "news",
+      "name": "Yiddish24 – חדשות ופודקאסטים",
+      "publisher": "Yiddish 24",
+      "description": "רדיו ופודקאסטים ביידיש: חדשות, ראיונות ותוכניות.",
+      "installSource": "play",
+      "iconUrl": "https://play-lh.googleusercontent.com/wT5ud1PSui9q3fLYNAp30EFciMIAkpF3SfaEobmQAwfWURwU5ttyMS5SezxtcNlTLQAumxophEMqunMBK1t1kg=s0-br30",
+      "iconExtension": "jpg"
+    },
     {
       "packageName": "org.kolel",
       "categoryId": "torah-study",
@@ -3072,6 +3117,566 @@
       "description": "פתיחה, סימון וחתימה על קובצי PDF.",
       "installSource": "play",
       "iconUrl": "https://play-lh.googleusercontent.com/VIohTA3wyJgKJ-SZzoJeYuykxyVFCbSmXFAjefIGQybY57FX44VCHyVa3CTOZROzWLbMc-VFwL4CEDj47LeRpM0=s0-br30",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.conceptispuzzles.sumsudoku",
+      "categoryId": "games",
+      "name": "SumSudoku – סודוקו סכומים",
+      "publisher": "Conceptis Ltd.",
+      "description": "סודוקו עם אזורי סכומים, בכמה דרגות קושי. ללא פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/TdI11lQd_-xT2aqBFCaMIghjPVC5-9ZJ3c1q40VvXFM-4iP9affnazMk4RUftCGRkjVy8QYs2tzQf0F93yusGQ=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.conceptispuzzles.multisudoku",
+      "categoryId": "games",
+      "name": "MultiSudoku – סודוקו משולב",
+      "publisher": "Conceptis Ltd.",
+      "description": "כמה לוחות סודוקו שמחוברים זה לזה. ללא פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/sF-YRrabCJNGcRUdq_ERX_uxvUOG13A7FLm_ZaqTXv0cQbBlNGmiqj-T_vzq9t9fwouiiHtbS5iJtORAo7JG=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.conceptispuzzles.slitherlink",
+      "categoryId": "games",
+      "name": "Slitherlink – חידת הלולאה",
+      "publisher": "Conceptis Ltd.",
+      "description": "חידת היגיון: מחברים נקודות ללולאה אחת לפי מספרים. ללא פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/cx1JqhH2az-gEzm19Uz6c889xmX1Xu3EcX5tm_SZ0fDs9WIlmeRGuXyVJzSniyu89JfAvCOYGoy7rAwjz-LcHw=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.conceptispuzzles.nurikabe",
+      "categoryId": "games",
+      "name": "Nurikabe – איים וקירות",
+      "publisher": "Conceptis Ltd.",
+      "description": "חידת היגיון: מסמנים איים וקירות לפי מספרים. ללא פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/C3n92eY0L9Mv0JFFCX3kWnbVzOBnF1NBfqYuFUAiBo43xqJE5UkySQVzjQK75xJBYDZzoqCbOQYp_z7FYXKsQA=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.conceptispuzzles.battleships",
+      "categoryId": "games",
+      "name": "צוללות – חידת היגיון",
+      "publisher": "Conceptis Ltd.",
+      "description": "מגלים היכן הספינות מסתתרות בלוח. משחק ליחיד, ללא פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/rGlaj5JhXr2T8hOpSxrYguMfl6agZIOvCA6BCqGOxwBOtjEB9jcqe99h17pWm1OYMAmrHv7fpjhTnMhgbLGfjA=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.conceptispuzzles.tictaclogic",
+      "categoryId": "games",
+      "name": "Tic-Tac-Logic – איקס עיגול",
+      "publisher": "Conceptis Ltd.",
+      "description": "חידות היגיון עם איקסים ועיגולים. ללא פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/gAX0o2Ndd2Mi13BmEns8YBuqb73Z-dutUh4FdS6HiqHqCsCWFAWqcWXTi_s7pcl0zjHOGb8q2UoeucQEXIZX=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.sagames.dominoesfree",
+      "categoryId": "games",
+      "name": "דומינו קלאסי",
+      "publisher": "SaGames",
+      "description": "דומינו נגד המכשיר, בשלוש שיטות משחק. עובד ללא אינטרנט וללא פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/rJXoW5uVBXtZAFkHOV86nRdZvErdsWPvLLLh4b7DEDKzwi0vvbjD6zldxEsJu5EuMj93wL1kBqJxQzd4WdehCw=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.hakelim.eretzir",
+      "categoryId": "games",
+      "name": "ארץ עיר – משחק משפחתי",
+      "publisher": "מיזם הכלים של גילעד רחמים",
+      "description": "ארץ עיר לכל המשפחה בטלפון אחד, עם שעון וניקוד. ללא פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/f24m5C-HZwVALBymkaDewLXeZdArZGbttT1AJ6sowtn8MX-GRo8UOOWWc4EKnqWnGatPMffI4bS3gIt3AXTa=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.yya.wordplay",
+      "categoryId": "games",
+      "name": "משחק מילים בעברית",
+      "publisher": "YYA",
+      "description": "בניית מילים על לוח נגד המחשב, בארבע רמות קושי. ללא אינטרנט וללא פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/vOKRAlK3WLiuOq4fD-xWzvHdLRDVFIecwXC2fuRMVK-ZT6m1EtqqgmGJvyPj023yylF_fw2k9M8C7KKb0RRP=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.developbyshwartz.kesem",
+      "categoryId": "games",
+      "name": "תשבצים בעברית",
+      "publisher": "Shwartz",
+      "description": "פתרון תשבצים עם חברים שמזמינים בקוד, ויצירת תשבץ משלכם. ללא פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/V1GH3Zl9i2yby_4-RglT771DnYSMwWH8r7_APSHuE7A4KxyBQBbF98yT92keX59OMI03ik3x0stafdNU-mQUQA=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.triuna.droidel",
+      "categoryId": "games",
+      "name": "Droidel – סביבון לחנוכה",
+      "publisher": "Triuna Software",
+      "description": "משחק סביבון לשניים עד ארבעה שחקנים, עם מוזיקה לחנוכה. ללא פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/d2kUldhw24cpABzS3CzzeXDX1qgjBGLiOy1WWPAx3HvOZvCq6escT-6Sk8paqGQ5Zw0pxHgFXHutTls13J6PpA=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.playtime613.app",
+      "categoryId": "games",
+      "name": "Playtime613 – משחקים יהודיים",
+      "publisher": "Yossi Freundlich",
+      "description": "משחקים יהודיים באנגלית לגילאי 4–15, עם בקרת הורים. ללא פרסומות וצ׳אט. חלק מהמשחקים בתשלום.",
+      "iconUrl": "https://play-lh.googleusercontent.com/UdSJwG4rCG92s-rXjIjieKShcclmiwbKdlAixDDC1b1rBSzq_F4TknLDw6OVipDZ9885h1IbiObceLQb12lxeKg=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.eladfinish.jewishbiblecontest",
+      "categoryId": "games",
+      "name": "הראשון בחידון – חידון התנ״ך",
+      "publisher": "Elad Finish",
+      "description": "תרגול לחידון התנ״ך: זיהוי פסוקים, שאלות וחיפוש.",
+      "iconUrl": "https://play-lh.googleusercontent.com/kWz7Zo7skDlI0S3pVVVh6OY1QLTwTMXuOcsnUQtgJXQ8OW34W9UWW2dtrIJI_7R5WLbmjUWdPsytfgblpOTlxQ=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.gemara.bechavaya.trivia",
+      "categoryId": "games",
+      "name": "גמרא בחוויה",
+      "publisher": "Tirnoer Digital",
+      "description": "משחק שאלות ללימוד מילים בארמית מהגמרא. כולל פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/CVDJCRiN5Tefjje96dD_DkZj_vnHVVpOinP-09mWjdrD_gP0hqByk0eoX4Bi5jJIhebqWCTSeiA75eeilSQUtpE=s0-br30",
+      "installSource": "play",
+      "iconExtension": "jpg"
+    },
+    {
+      "packageName": "com.rushhours.app",
+      "categoryId": "games",
+      "name": "Rush Hours – פקק תנועה",
+      "publisher": "Imelein",
+      "description": "מזיזים מכוניות כדי לפנות דרך למכונית האדומה. ללא פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/R54BtP9eQvT-fydNHl4odyqfYAOMEYy84FZKvwSkBxao_qDezSzLH-tQJtku0JJaHvXVFp5ucOW8jQOZwe7lZA=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.kiragames.unblockmefree",
+      "categoryId": "games",
+      "name": "Unblock Me – הזזת בלוקים",
+      "publisher": "Kiragames Co., Ltd.",
+      "description": "חידת הזזת קוביות עץ, באלפי שלבים. כולל פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/ECbfoIrVgte0h1cibXfDuUiQ3GaSJbqq_mM5mLPMW2d304nBtLvy-aDMyl4yItnwvON8t7NH7Tyr2ZT3GmhXOA=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.littlebeargames.tangram",
+      "categoryId": "games",
+      "name": "Tangram Master – טנגרם",
+      "publisher": "Little Bear Productions",
+      "description": "הרכבת צורות מחלקי טנגרם, ביותר מ־400 שלבים. כולל פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/pErmeX1u9RiwFyO_Q970-tlKwAIOOsuij6sVbvhHtyjsy9xAx-oqwcZm2DMGPXe7H1Y2SWvvuMA5Pwz2e9U7og=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.bigduckgames.flowbridges",
+      "categoryId": "games",
+      "name": "Flow Free: Bridges",
+      "publisher": "Big Duck Games LLC",
+      "description": "חיבור צבעים בצינורות וגשרים. כולל פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/mvJ1SE8DXN_PVBq0WG0_5ijy4i6itKeaNIcc3b3U350zXYM0EBa7yz-fWlK-9tWarmun6oNhGtZl1qbZdqLt=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.bigduckgames.flowhexes",
+      "categoryId": "games",
+      "name": "Flow Free: Hexes",
+      "publisher": "Big Duck Games LLC",
+      "description": "חיבור צבעים בלוח משושים. כולל פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/_TU23d7dydyoW04A6iUZ5CHAsmVKI76Q_3CLXlRGXDIwmsRaPqOGezXv3rXwFVFDE58a3wjO7Mjj4Vee01YRYYY=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.ravensburger.memory",
+      "categoryId": "games",
+      "name": "memory® – משחק זיכרון",
+      "publisher": "Ravensburger Verlag GmbH",
+      "description": "משחק הזיכרון של Ravensburger, ליחיד או לכמה שחקנים. חלק מהקלפים בתשלום.",
+      "iconUrl": "https://play-lh.googleusercontent.com/NpUltswYCU49bvfS5x_TtXTsF3uzuzQry9JAlXB_4f2ZVzv1x5ml_yV25LEHXGq5tHHe7vIeRxStNOUEKWbF9w=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.shwartz.alefbeit",
+      "categoryId": "education",
+      "name": "לוח האותיות – לימוד אלף בית",
+      "publisher": "Shwartz",
+      "description": "לימוד אותיות, ניקוד, קריאה וכתיבה במשחקים לגילאי 3–7. ללא פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/p_sRUvkzRrfCqCOF1tgTgfbkj5gMgGbvS4kQqN2C0NpND9YCeMpe-exQrDWHwhQWBz4jCR0DZkXjsST9FRDQ=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.vesko.hellofirstgrade",
+      "categoryId": "education",
+      "name": "שלום כיתה אלף",
+      "publisher": "Vesko Latchev",
+      "description": "הכנה לכיתה א׳: אותיות, צלילים, ניקוד וחריזה. ללא פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/X-4O9DBjpfYVJPEQwXOzKMO-7QG-IYB6v2xs2cCeDIezbG177bNabPiEuECbT8r6ThzUiC7utlENv84ztpKMAg=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.alephkids.aleph",
+      "categoryId": "education",
+      "name": "אלף – לימוד אותיות לילדים",
+      "publisher": "Elinor Fuchs Mizrahi",
+      "description": "כתיבת אותיות ומספרים באצבע, לגן ולהכנה לכיתה א׳. ללא פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/Z5F9rQAirh_xajt3DymH8ey4POHNt4Z5_i8ga_CCy22ySukh7Fs7Wwav6ymfPvZnW4X11M9FusAL0kwsEeN-EQ=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.mytorahkids.alephbeth",
+      "categoryId": "education",
+      "name": "מיי תורה קידס – אלף בית",
+      "publisher": "MY EDU KIDS",
+      "description": "לימוד כתיבת אותיות ומספרים במשחקים לילדים. ללא פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/QomSCClvJw50tTlvLEMo3m3RdjjV8oKOEXu340HRoOxBAKHYGh6ZfNukCKY8Xj6e-yukoO5kW4851QsM1r8NVg=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.slatescience.Matific",
+      "categoryId": "education",
+      "name": "Matific – חשבון לילדים",
+      "publisher": "Matific - Educational Maths Games",
+      "description": "תרגול חשבון במשחקים לגילאי 4–15. דורש מנוי לאחר תקופת ניסיון.",
+      "iconUrl": "https://play-lh.googleusercontent.com/bYD5Le7vNGE-W1kuX9N4Y9ylRpn9BKteFO6veeLC0APXwCm6GG5D-UydA7tjhvpwDCXTCcxJyOJ_SblSFpjsOQ=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "org.scratchjr.android",
+      "categoryId": "education",
+      "name": "ScratchJr – תכנות לילדים",
+      "publisher": "Scratch Foundation",
+      "description": "לימוד יסודות התכנות לילדים מגיל 5, בבניית סיפורים פשוטים.",
+      "iconUrl": "https://play-lh.googleusercontent.com/5HDWVRFGe6t3V_Ad8W17QIM83qr4Rv2IsBEDaHFjtF0IxqfRY4qo694p53MyXlVK-l-GM4YhsgmphjLRnccjqw=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.ichi2.anki",
+      "categoryId": "education",
+      "name": "AnkiDroid – כרטיסיות לימוד",
+      "publisher": "AnkiDroid Open Source Team",
+      "description": "שינון וחזרה בעזרת כרטיסיות שיוצרים לבד. קוד פתוח, ללא פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/P0vG3wxzsS8UxJgIMEKEAcqdGfrgNrK4tJAA5-Tp3SPn3_fSdiTYjTJIkDzlGPmU7YtPIYSndmd_zf_Askafpw=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "air.com.toraland.LemaaseApp",
+      "categoryId": "judaism",
+      "name": "למעשה – שימושון יהדות",
+      "publisher": "התורה והארץ (ע\"ר)",
+      "description": "סידור, זמני היום, לימוד יומי, חישוב מעשרות ושאלות לרבנים. מבית התורה והארץ.",
+      "iconUrl": "https://play-lh.googleusercontent.com/VIiKlnIAnydhdd7dWg5pF3OKhdz5EehYz_irN2-cHsdtI7NoznukywJbCvcSJlqVBZ7CA6kn4PrB78pz4v_U=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.blueprintfoundation.myjewisheverything",
+      "categoryId": "judaism",
+      "name": "My Jewish Everything",
+      "publisher": "Blueprint Foundation",
+      "description": "סידור, חומש, זמנים, לוח עברי ובתי כנסת קרובים, באנגלית ובעברית.",
+      "iconUrl": "https://play-lh.googleusercontent.com/BhnmobkZYzkbx77KQbS0vL3D3e4vkZo2y4As5Waowzy3M22qsanujDqLV7E2hp_SV-c73n38_l4PstaINg_f=s0-br30",
+      "installSource": "play",
+      "iconExtension": "jpg"
+    },
+    {
+      "packageName": "com.torahapp.pash",
+      "categoryId": "torah-study",
+      "name": "תורה עם מפרשים",
+      "publisher": "tkyt",
+      "description": "חמישה חומשי תורה עם חיפוש, סימניות והערות אישיות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/IAZ5HrKtAweC_iz-IjkNKkROZa2Tsvhf9NGoARO2AS9CzJTsOZ19yLVAM33iovYtMeDOT_20GtjmBa0du1X8eg=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.jber.kosherfood",
+      "categoryId": "kashrut",
+      "name": "כשר בסביבה",
+      "publisher": "YBDev",
+      "description": "מסעדות ועסקים כשרים לפי מיקום וסוג הבד״ץ. כולל פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/S8LAcM9wg6KQVNegjakbVDIzG0YZujglpON7twJYqoBjKI_5aovf6CDGIa2JM-BgsUdL-ANXehqt733dCJX-coU=s0-br30",
+      "installSource": "play",
+      "iconExtension": "jpg"
+    },
+    {
+      "packageName": "uk.isitkosher.isitkosheruk",
+      "categoryId": "kashrut",
+      "name": "Is It Kosher? UK",
+      "publisher": "isitkosher.uk",
+      "description": "חיפוש מוצרים כשרים ברשימת בית הדין של לונדון (KLBD), באנגלית.",
+      "iconUrl": "https://play-lh.googleusercontent.com/7E-MLLkwdv94U7ZApwjGiaU_olg09gHH31l_Xd1g0z3TvzoFa_UvGJDLegIU_h3a4OoIkk9vmeyF_0pf6jHOLw=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.radioco.m22310aa09",
+      "categoryId": "music",
+      "name": "Chabad.org Jewish Music",
+      "publisher": "Chabad.org Jewish Apps",
+      "description": "מוזיקה יהודית וחסידית ברצף, עם טיימר שינה. ללא פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/krHPB6mHLqM9HdgCTl1-ZJSHPel00lNeBEi1_DM0P1jvEcE6vzPjT237bporhGsu64l3501I2pDWyHbSP12afeg=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.microsoft.office.excel",
+      "categoryId": "office",
+      "name": "Microsoft Excel",
+      "publisher": "Microsoft Corporation",
+      "description": "קריאה ועריכה של גיליונות Excel.",
+      "iconUrl": "https://play-lh.googleusercontent.com/yycGmvRqYttLxLsu_2mMo17jb5KVfrSSj0W67w5nN6QcOn30HIxQ7DBwdNVtbTRTFCQNd5vNyd-bgeGfmiSS=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.microsoft.office.powerpoint",
+      "categoryId": "office",
+      "name": "Microsoft PowerPoint",
+      "publisher": "Microsoft Corporation",
+      "description": "צפייה במצגות ועריכתן.",
+      "iconUrl": "https://play-lh.googleusercontent.com/T1Jpfdfi6q8x0da-eNvBve4UlTxxLBGDFEeXR9sH5uFwU5m6EUpaK6vL4J3t4Gc9RlzDCgmsp4N4E8aeNCmNCw=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.microsoft.office.onenote",
+      "categoryId": "office",
+      "name": "Microsoft OneNote",
+      "publisher": "Microsoft Corporation",
+      "description": "פנקס הערות מסודר, עם סנכרון בין מכשירים.",
+      "iconUrl": "https://play-lh.googleusercontent.com/9EfkTyLOKF8za5xRjWQOSkGn-YuXnPVYbXBN9mT_HZp9PcIuMl4wqxTBeE-iN0fbfYDqBiUdr8Vd2ip9sX2n0g=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.microsoft.todos",
+      "categoryId": "office",
+      "name": "Microsoft To Do",
+      "publisher": "Microsoft Corporation",
+      "description": "רשימות משימות ותזכורות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/0fRzm2MnlTBFTzOc2nnQQvnsW4r3r1m4gN1oo33JDoNejOkgg1iy0BuUNrX81wGd6RRPb-Epwa3w_1jvToiU=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.google.android.apps.docs.editors.slides",
+      "categoryId": "office",
+      "name": "Google Slides",
+      "publisher": "Google LLC",
+      "description": "יצירה ועריכה של מצגות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/xqxFEBjrkpXc_RtE9sPfOEftQmPS0KhFg3IHWyaYVS243dIEbQArz1xOhPgfF_s1NCHpVNBPeb5ykWU_LqyUDw=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.google.android.apps.tasks",
+      "categoryId": "office",
+      "name": "Google Tasks",
+      "publisher": "Google LLC",
+      "description": "רשימת משימות שמשתלבת ביומן Google.",
+      "iconUrl": "https://play-lh.googleusercontent.com/CHgl9nsIJn7g-QeUk-08KGHk0baiEsK3buBTVnOpatdFfF5HFzgbiGliR1lt8jRv29sYJQ0HQlDmlz544oMdDQ=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.google.android.gm",
+      "categoryId": "communication",
+      "name": "Gmail",
+      "publisher": "Google LLC",
+      "description": "הדואר האלקטרוני של Google. כולל פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/c6KD_8-GvnGRJA4lRQ4y5YnUa3-LOeYAS7ubw1jWyB9bmr6Kj6zzRvh2A5WBB-Vd3e6zhElmhDv07fCJx2Fc=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.microsoft.teams",
+      "categoryId": "communication",
+      "name": "Microsoft Teams",
+      "publisher": "Microsoft Corporation",
+      "description": "פגישות ושיחות לעבודה וללימודים.",
+      "iconUrl": "https://play-lh.googleusercontent.com/afnciqsoxrp8BYGFAS_BZtUBn2NvmxTVoKFproR5SljREfTBnueRjPxzxCXvIJNYTUdbtOWz-_GjVuOCMfi7fiU=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.x8bit.bitwarden",
+      "categoryId": "antivirus",
+      "name": "Bitwarden – מנהל סיסמאות",
+      "publisher": "Bitwarden Inc.",
+      "description": "שמירת סיסמאות בכספת מוצפנת. קוד פתוח.",
+      "iconUrl": "https://play-lh.googleusercontent.com/ezsPZ5JtRMkMd6DtbUOZghm4m-EbYcZSzXAIxJMumYOaDP9sI8o-DN8-tZpds0HJUXb-ur7F-oB9rFH78Jy2lA=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.connect.enduser",
+      "categoryId": "security-cameras",
+      "name": "Hik-Connect",
+      "publisher": "Hik-Connect",
+      "description": "צפייה במצלמות ובמערכות אבטחה של Hikvision.",
+      "iconUrl": "https://play-lh.googleusercontent.com/pZc8UbeFLOvBcK_cwOzk4t-zlPrZI7HeZr_sQbqziE9hquGW0pGU-0bA1HHcnvmW71MR2j8_v_X7H2uQFP8eyFs=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.mm.android.DMSS",
+      "categoryId": "security-cameras",
+      "name": "DMSS – מצלמות Dahua",
+      "publisher": "Hangzhou Dong Bin Information Technology Co., Ltd.",
+      "description": "צפייה במצלמות ובמערכות אבטחה של Dahua.",
+      "iconUrl": "https://play-lh.googleusercontent.com/sbDXLiTckBTvEDroxvvq-mBMuYMactl22qBTbO2k_YpEOeseLBjnjOpW6ShJr2YFLqnXVxJGK202Ntenzdz1=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.teamviewer.teamviewer.market.mobile",
+      "categoryId": "remote-support",
+      "name": "TeamViewer – שליטה מרחוק",
+      "publisher": "TeamViewer",
+      "description": "שליטה במחשב או במכשיר אחר מהטלפון.",
+      "iconUrl": "https://play-lh.googleusercontent.com/ziceP9Ih1fJCDJ7Y4vtsVejEsakMD6i2bxexTl_PFxSDs6M46X02QDGzfPlIJlcDZgahzWycdixXxoIvrIaFiA=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.google.chromeremotedesktop",
+      "categoryId": "remote-support",
+      "name": "Chrome Remote Desktop",
+      "publisher": "Google LLC",
+      "description": "גישה מהטלפון למחשב שלכם.",
+      "iconUrl": "https://play-lh.googleusercontent.com/F6rQGWPtHDR5IGkqHwlmNVMqy_pNoPtUgEE_JuXuAynlkH9L6Lq5u5WzOMj3NU95vdv6B3NrjZMLEujlDfOxmw=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.trackinglabs.parceltracker",
+      "categoryId": "delivery",
+      "name": "מעקב משלוחים – Parcel Tracker",
+      "publisher": "Tracking Labs",
+      "description": "מעקב אחר חבילות של דואר ישראל, DHL, UPS וחברות נוספות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/j6hZ8if9ll1Jld9-tkCX9_fdgmV-p-7iPYYfr7rl7KyEloCWS_XBxJ4QFVxS_5JHHqcH6jhL3640bofQ20Gx=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "yqtrack.app",
+      "categoryId": "delivery",
+      "name": "17TRACK – מעקב חבילות",
+      "publisher": "VASTAR SINGAPORE TECHNOLOGY PTE. LTD.",
+      "description": "מעקב אחר חבילות מחו״ל, עם זיהוי אוטומטי של חברת השילוח.",
+      "iconUrl": "https://play-lh.googleusercontent.com/UH4oAoMrh3kj94ax-A0--Q3EIkxjXGmz4Rh7fquH8K3AcjhFAL79PN05hpUlL7h3PG5vTvziRzES3daiWe6bmQ=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.dhl.exp.dhlmobile",
+      "categoryId": "delivery",
+      "name": "DHL Express",
+      "publisher": "DHL Express",
+      "description": "מעקב אחר משלוחי DHL והזמנת משלוח.",
+      "iconUrl": "https://play-lh.googleusercontent.com/tFMQdvJ30X72vN9vGxCvO_t4obx-TWg2tdcoOEIs5CHiI2rRu6-zUkFfT-XGaAEw4orX5sB3iRPtSm9yR3H9GBI=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.wizzair.WizzAirApp",
+      "categoryId": "transport",
+      "name": "Wizz Air",
+      "publisher": "Wizz Air Hungary",
+      "description": "הזמנת טיסות וכרטיס עלייה למטוס של Wizz Air.",
+      "iconUrl": "https://play-lh.googleusercontent.com/KPB2Yt_Wk1hjUnUlu39NvXzPMh209MktGGA-sqZ0SCVUfJLZwyRKaW7gKA4qQ8uOfwyrC55Oldz7k-p9ZVjBJEI=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.pillreminder.app",
+      "categoryId": "health",
+      "name": "תזכורת תרופות",
+      "publisher": "Lena Labs, LLC",
+      "description": "תזכורות לנטילת תרופות ומעקב. אינה מחליפה הוראות רופא.",
+      "iconUrl": "https://play-lh.googleusercontent.com/RTBD3aVVQvo2r2tCMEf01RoH7rw1bbcKzNz1Oacq5SNp87qUxBvqMW0m1wYSnCskWV4brm8eRbAi1PpgdEQzeKw=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "il.gov.police.appointments",
+      "categoryId": "public",
+      "name": "זימון תורים – משטרת ישראל",
+      "publisher": "Israel Police",
+      "description": "הזמנת תור לשירותי המשטרה לפי יישוב.",
+      "iconUrl": "https://play-lh.googleusercontent.com/vi2Pslg3wmBVeh2wo3IoSebrQqz-beAoo94c_IpHrUzjoCTgEUMUyT34GXVI1ZdGMZoBVgG-cnD_3r9P2OrQAA=s0-br30",
+      "installSource": "play",
+      "iconExtension": "jpg"
+    },
+    {
+      "packageName": "com.payoneer.android",
+      "categoryId": "finance",
+      "name": "Payoneer",
+      "publisher": "Payoneer Inc.",
+      "description": "ניהול תשלומים עסקיים מחו״ל.",
+      "iconUrl": "https://play-lh.googleusercontent.com/q-o4NhVQa2SosYLcT9diYsdYymUqFrFDG0D74eorBbGgrNSOLCSFANAEe_vbjwXkOavIpT8Nk_6cvgxUDkpHtA=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "app.cookmine",
+      "categoryId": "food",
+      "name": "CookMine – ספר מתכונים",
+      "publisher": "cookmine",
+      "description": "שמירה וארגון של מתכונים, ורשימת קניות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/6XHpJCNwv7yUJvAgRJAXb9wZTLU5YO74BRdTsZlbfuYAWjEZWwYjVAatSrFVXHOuHfIhGabhmofjfcRTgPOB2A=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "com.windyty.android",
+      "categoryId": "leisure",
+      "name": "Windy – מזג אוויר",
+      "publisher": "Windyty SE",
+      "description": "תחזית, מפות גשם ורוח והתראות מזג אוויר. ללא פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/u-KmXMFiH9SLeIpYeNBKzHrwRX3Fi53H4ij3240cuOqxnrMMTpb8n0bVEC25VzqTKU90m43l4UaBg8ahP9RcUg=s0-br30",
+      "installSource": "play",
+      "iconExtension": "png"
+    },
+    {
+      "packageName": "org.fossify.gallery",
+      "categoryId": "photography",
+      "name": "Fossify Gallery – גלריה",
+      "publisher": "Fossify",
+      "description": "גלריית תמונות במכשיר, עם עריכה בסיסית. קוד פתוח, ללא פרסומות.",
+      "iconUrl": "https://play-lh.googleusercontent.com/A2uIgrvDOu5TgsCnEw_WYb2N2yTzGQon3_V5jO6PI1EBcwJlILSx_F6_9PZ3yzLppMLSa8p6TU6jeK3sd9gz=s0-br30",
+      "installSource": "play",
       "iconExtension": "png"
     }
   ]
