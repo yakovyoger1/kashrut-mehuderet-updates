@@ -1,12 +1,13 @@
 {
   "schemaVersion": 1,
-  "versionCode": 71,
-  "versionName": "0.11.44",
+  "versionCode": 72,
+  "versionName": "0.11.45",
   "minSdk": 26,
-  "url": "https://raw.githubusercontent.com/yakovyoger1/kashrut-mehuderet-updates/main/apk/kashrut-mehuderet-v0.11.44.apk",
-  "size": 18732021,
-  "sha256": "5a4cfa45783b81d815116ef1880ecdbca80b920e91fd5621b1e0fc3d9487a10d",
+  "url": "https://raw.githubusercontent.com/yakovyoger1/kashrut-mehuderet-updates/main/apk/kashrut-mehuderet-v0.11.45.apk",
+  "size": 24471533,
+  "sha256": "20c4753c776630e603e8d25dcb987f3297c057f74a6332543096aec114f7b901",
   "notes": [
-    "בדיקת מנגנון העדכון. אין שינויים אחרים."
+    "נוספו 56 אפליקציות: 20 משחקים, ולימודים, יהדות, כשרות, משרד, משלוחים ועוד.",
+    "בקטלוג יש עכשיו 354 אפליקציות."
   ]
 }
